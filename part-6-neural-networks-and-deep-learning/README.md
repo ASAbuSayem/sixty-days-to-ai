@@ -1,0 +1,19 @@
+# Part VI · Neural Networks and Deep Learning
+
+Days 37–47. Open a notebook on GitHub to read it, or press **Open in Kaggle** to run it.
+
+| Day | Notebook | Run | Note |
+|---|---|---|---|
+| 37 | [The Perceptron](day37-the-perceptron.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/ASAbuSayem/sixty-days-to-ai/blob/main/part-6-neural-networks-and-deep-learning/day37-the-perceptron.ipynb) |  |
+| 38 | [Backpropagation from Scratch](day38-backpropagation-from-scratch.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/ASAbuSayem/sixty-days-to-ai/blob/main/part-6-neural-networks-and-deep-learning/day38-backpropagation-from-scratch.ipynb) |  |
+| 39 | [PyTorch Essentials](day39-pytorch-essentials.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/ASAbuSayem/sixty-days-to-ai/blob/main/part-6-neural-networks-and-deep-learning/day39-pytorch-essentials.ipynb) |  |
+| 40 | [Training Deep Networks Well](day40-training-deep-networks-well.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/ASAbuSayem/sixty-days-to-ai/blob/main/part-6-neural-networks-and-deep-learning/day40-training-deep-networks-well.ipynb) |  |
+| 41 | [Convolutional Networks](day41-convolutional-networks.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/ASAbuSayem/sixty-days-to-ai/blob/main/part-6-neural-networks-and-deep-learning/day41-convolutional-networks.ipynb) |  |
+| 42 | [Project: An Image Classifier](day42-project-an-image-classifier.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/ASAbuSayem/sixty-days-to-ai/blob/main/part-6-neural-networks-and-deep-learning/day42-project-an-image-classifier.ipynb) | Saves `digits_cnn.pt`, used again on Day 58 |
+| 43 | [Sequences and Recurrent Networks](day43-sequences-and-recurrent-networks.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/ASAbuSayem/sixty-days-to-ai/blob/main/part-6-neural-networks-and-deep-learning/day43-sequences-and-recurrent-networks.ipynb) |  |
+| 44 | [Word Embeddings](day44-word-embeddings.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/ASAbuSayem/sixty-days-to-ai/blob/main/part-6-neural-networks-and-deep-learning/day44-word-embeddings.ipynb) |  |
+| 45 | [Attention and Transformers](day45-attention-and-transformers.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/ASAbuSayem/sixty-days-to-ai/blob/main/part-6-neural-networks-and-deep-learning/day45-attention-and-transformers.ipynb) |  |
+| 46 | [Transfer Learning](day46-transfer-learning.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/ASAbuSayem/sixty-days-to-ai/blob/main/part-6-neural-networks-and-deep-learning/day46-transfer-learning.ipynb) |  |
+| 47 | [Generative Models](day47-generative-models.ipynb) | [![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/ASAbuSayem/sixty-days-to-ai/blob/main/part-6-neural-networks-and-deep-learning/day47-generative-models.ipynb) |  |
+
+[← Back to all parts](../README.md)

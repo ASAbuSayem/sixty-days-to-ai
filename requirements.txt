@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+torch
+gymnasium
+fastapi
+httpx
+joblib
+jupyter
