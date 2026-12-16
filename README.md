@@ -20,7 +20,7 @@ One notebook per day, from your first Python program to transformers, reinforcem
 
 ## How to run
 
-- **Kaggle (easiest):** open any part folder and press **Open in Kaggle** next to a notebook. No installation needed.
+- **Kaggle or Google Colab (easiest):** open any part folder and press **Open in Kaggle** or **Open in Colab** next to a notebook. No installation needed.
 - **Your own computer:** install Python 3.10 or later, then `pip install -r requirements.txt` and open the notebooks in Jupyter or VS Code.
 
 ## The book
