@@ -5,6 +5,11 @@
 Companion code for the book **Sixty Days to Artificial Intelligence: From Your First Line of Python to Modern Machine Learning** by Md. Abu Sayem.
 One notebook per day, from your first Python program to transformers, reinforcement learning and a served model.
 
+<p align="center">
+  <a href="https://www.amazon.com/dp/B0HWX8N4SB"><img src="https://img.shields.io/badge/Paperback-Amazon-FF9900?style=for-the-badge&logo=amazon&logoColor=white" alt="Paperback on Amazon"></a>
+  <a href="https://www.amazon.com/dp/B0HX1LS3MC"><img src="https://img.shields.io/badge/Kindle-eBook-146EB4?style=for-the-badge&logo=amazon&logoColor=white" alt="Kindle eBook on Amazon"></a>
+</p>
+
 ## The eight parts
 
 | Part | Topic | Days |
@@ -25,7 +30,10 @@ One notebook per day, from your first Python program to transformers, reinforcem
 
 ## The book
 
-📘 Amazon: *link coming soon*
+The book is available on Amazon in two formats:
+
+- 📘 **Paperback:** [amazon.com/dp/B0HWX8N4SB](https://www.amazon.com/dp/B0HWX8N4SB)
+- 📱 **Kindle eBook:** [amazon.com/dp/B0HX1LS3MC](https://www.amazon.com/dp/B0HX1LS3MC) (also on [Amazon.in](https://www.amazon.in/dp/B0HX1LS3MC) and every other Kindle store; free to read with Kindle Unlimited)
 
 ## License
 
